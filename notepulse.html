@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <nav>
+        <div class="menu">
+            <div class="menu-actions">
+                <a href="index.html">Main Page</a>
+            </div>
+            <div class="menu-links">
+                <a href="#desc">Description</a>
+                <a href="#general">General</a>
+                <a href="#libraries">Libraries</a>
+                <a href="#playfield">PlayField</a>
+                <a href="#Chart">Chart Editor</a>
+                <a href="#modchart">Modchart</a>
+                <!--a href="#modding">Modding</a-->
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section id="desc">
+            <h1>NP Lorem</h1>
+            <p>lorem ipsum dolor sit amet</p>
+            <p>
+                Latest stable version: Socorro necesito js<br>
+                Latest commit:
+            </p>
+        </section>
+
+        <section id="Features">
+            <section id="general">
+                <h2>General Changes</h2>
+                <ul>
+                    <li>Improved <a href="#libraries">libraries</a></li>
+                    <li><a href="#modchart">Modcharting integration</a></li>
+                    <li>Changed FPS display to V-Slice's style</li>
+                    <li>Changed soundtray to V-Slice's design</li>
+                    <li>Added sustain note splashes</li>
+                    <li>Added a comprehensive <a href="#playfield">PlayField system</a></li>
+                    <li>Debug prints now render as an OpenFL sprite layer over the game</li>
+                    <li>Reorganized source code structure</li>
+                    <li>Added fifth rating category</li>
+                    <li>Camera movement feedback on note hit</li>
+                    <li>Customizable frame counts for health icons</li>
+                </ul>
+            </section>
+
+            <section id="libraries">
+                <h2>Libraries</h2>
+                <ul>
+                    <li>flixel =><br>git: <strong>https://github.com/Manganosl/flixel</strong><br>branch:
+                        <strong>NP</strong></li>
+                    <li>flixel-addons =><br><strong>haxelib</strong><br>version: <strong>3.2.3</strong></li>
+                    <li>flixel-animate =><br>git:
+                        <strong>https://github.com/MaybeMaru/flixel-animate</strong><br>branch:
+                        <strong>dcaa33ca8845f23d7c4c441025cecaacc91b0eff</strong></li>
+                    <li>openfl =><br>git: <strong>https://github.com/Manganosl/openfl</strong><br>branch:
+                        <strong>NP</strong></li>
+                    <li>lime =><br>git: <strong>https://github.com/Manganosl/lime</strong><br>branch:
+                        <strong>NP</strong></li>
+                    <li>hxcpp =><br>git: <strong>https://github.com/CodenameCrew/cne-hxcpp</strong><br>branch:
+                        <strong>master</strong></li>
+                    <li>moonchart =><br><strong>haxelib</strong><br>version: <strong>0.5.1</strong></li>
+                    <li>funkin.vis =><br>git: <strong>https://github.com/FunkinCrew/funkVis</strong><br>branch:
+                        <strong>22b1ce089dd924f15cdc4632397ef3504d464e90</strong></li>
+                    <li>grig.audio =><br>git: <strong>https://gitlab.com/haxe-grig/grig.audio.git</strong><br>branch:
+                        <strong>cbf91e2180fd2e374924fe74844086aab7891666</strong></li>
+                    <li>nape-haxe4 =><br><strong>haxelib</strong><br>version: <strong>2.0.22</strong></li>
+                    <li>hxvlc =><br><strong>haxelib</strong><br>version: <strong>2.3.1</strong></li>
+                    <li>hxcpp-debug-server =><br><strong>haxelib</strong><br>version: <strong>1.2.4</strong></li>
+                    <li>tjson =><br><strong>haxelib</strong><br>version: <strong>1.4.0</strong></li>
+                    <li>json2object =><br><strong>haxelib</strong><br>version: <strong>3.11.0</strong></li>
+                    <li>hxjsonast =><br><strong>haxelib</strong><br>version: <strong>1.1.0</strong></li>
+                    <li>hxdiscord_rpc =><br>git:
+                        <strong>https://github.com/CodenameCrew/cne-hxdiscord_rpc</strong><br>branch:
+                        <strong>old</strong></li>
+                    <li>linc_luajit =><br>git: <strong>https://github.com/superpowers04/linc_luajit</strong><br>branch:
+                        <strong>master</strong></li>
+                    <li>hscript_improved =><br>git:
+                        <strong>https://github.com/CodenameCrew/hscript-improved</strong><br>branch:
+                        <strong>codename-dev</strong></li>
+                    <li>foxlite =><br><strong>haxelib</strong></li>
+                </ul>
+            </section>
+
+            <section id="playfield">
+                <h2>PlayField System</h2>
+                <ul>
+                    <li>Custom keyCount per playfield</li>
+                    <li>Configurable Player/CPU control per field or per individual strum line</li>
+                    <li>Multiple playfields controlled simultaneously by Player with independent key counts</li>
+                    <li>Customizable note hit and note miss callbacks</li>
+                    <li>Dynamic reassignment of note fields and strums</li>
+                    <li>Unlimited concurrent playfields</li>
+                </ul>
+            </section>
+
+            <section id="Chart">
+                <h2>Chart Editor</h2>
+                <p>Create and edit charts from NotePulse and other engines. Based on a modified Psych 1.0 chart editor
+                    with extended functionality:</p>
+                <ul>
+                    <li>Unlimited charting lanes</li>
+                    <li>Key configurations from 1 to 16 keys</li>
+                    <li>Independent character assignment per lane</li>
+                    <li>Remastered UI layout</li>
+                    <li>Lateral bar navigation for song scrubbing</li>
+                    <li>Character preview boxes during playback</li>
+                    <li>Textured sustain rendering</li>
+                    <li>Grid zoom controls (Ctrl + +/-)</li>
+                    <li>Grid horizontal pan (I / O)</li>
+                    <li>Fixed note movement behavior across varying zoom levels</li>
+                    <li>Undo/Redo stability fixes</li>
+                    <li>Chart importer via Moonchart (CNE, StepMania, Clone Hero, V-Slice)</li>
+                    <li>Camera target events decoupled from section ownership</li>
+                    <li>Mid-section BPM change events</li>
+                    <li>Substring matching in dropdown search bars</li>
+                    <li>Full-screen grid rendering for all visible notes</li>
+                    <li>Multi-lane playtesting with modchart toggle options</li>
+                    <li>JSON-driven custom event parameter system</li>
+                </ul>
+                <img src="assets/chart.png" alt="Chart Editor Interface">
+            </section>
+
+            <section id="modchart">
+                <h2>Modcharting</h2>
+                <p>
+                    Powered by a modified <a href="https://github.com/nebulazorua/psych-modchart-thing" target="_blank" rel="noopener">modchart backend</a> created by NebulaZorua, enabling 3D transformations, strum
+                    manipulation, timed easing curves, and path rendering.
+                </p>
+                <ul>
+                    <li>Custom sustain mesh rendering</li>
+                    <li>Legacy Psych variable compatibility (e.g., note.offsetX)</li>
+                    <li>Scriptable modifier plugins</li>
+                    <li>DrawInstruction architecture replacing Vector3 (supports alpha, glow, rotation)</li>
+                    <li>Rendering performance optimizations</li>
+                    <li>Extended default modifier library</li>
+                    <li>Visual note path rendering</li>
+                    <li>Node graph and alias mapping</li>
+                    <li>Pseudo-3D transformation pipeline</li>
+                </ul>
+
+                <section id="modEdit">
+                    <h3>Modchart Editor</h3>
+                    <p>Includes a real-time visual editor. Position modchart events on the timeline grid to see instant
+                        note position updates, path previews, and angle transforms.</p>
+                </section>
+                <img src="assets/modchart.gif" alt="Modchart Engine Preview">
+            </section>
+
+            <section id="crash">
+                <h2>Crash Handler</h2>
+                <p>
+                    Prevents sudden application crashes on unhandled exceptions. Intercepts runtime errors and
+                    transitions safely to a dedicated stack trace display state, allowing recovery back to the Main
+                    Menu.
+                </p>
+                <img src="assets/crash-handler.png" alt="Crash Handler img">
+            </section>
+        </section>
+
+        <section class="scripting">
+            <div class="maximizar">
+                <img id="rightImg" src="assets/legacyEvent.png" alt="Legacy Events box">
+                <h4>Legacy Events</h4>
+                <p>Legacy events without a JSON descriptor use the standard two-parameter string format (value1, value2).</p>
+            </div>
+        </section>
+
+        <section class="scripting">
+            <h4>Custom JSON Events</h4>
+            <p>Structured custom events define their parameters via JSON files:</p>
+            <img id="rightImg" src="assets/newEvent.png" alt="New Events box">
+
+<!-- Lo entiendo? A medias, pero supongo que si -->
+<pre class="hljs"><code class="language-json">{
+    <span class="hljs-attr">"params"</span>: [
+        {
+            <span class="hljs-attr">"name"</span>: <span class="hljs-string">"Speed"</span>,
+            <span class="hljs-attr">"type"</span>: <span class="hljs-string">"Float(0, 10, 0.1, 2)"</span>,
+            <span class="hljs-attr">"defaultValue"</span>: <span class="hljs-string">"1.0"</span>
+        },
+        {
+            <span class="hljs-attr">"name"</span>: <span class="hljs-string">"Target"</span>,
+            <span class="hljs-attr">"type"</span>: <span class="hljs-string">"DropDown('Player', 'CPU1', 'Both')"</span>,
+            <span class="hljs-attr">"defaultValue"</span>: <span class="hljs-string">"Player"</span>
+        }
+    ]
+}
+</code></pre>
+
+            <p>Scripting callbacks accommodate both legacy and extended parameter events:</p>
+
+<!-- Joder si que es incomodo usar esto tio -->
+<pre class="hljs"><code class="language-haxe"><span class="hljs-comment">// Legacy callback (splits parameters with comma)</span>
+<span class="hljs-keyword">function</span> <span class="hljs-title">onEvent</span>(eventName:<span class="hljs-type">String</span>, v1:<span class="hljs-type">String</span>, v2:<span class="hljs-type">String</span>, strumTime:<span class="hljs-type">Float</span>) {}
+
+<span class="hljs-comment">// Modern typed callback</span>
+<span class="hljs-keyword">function</span> <span class="hljs-title">onChartEvent</span>(eventName:<span class="hljs-type">String</span>, parameters:<span class="hljs-type">Array</span><<span class="hljs-type">Dynamic</span>>, strumTime:<span class="hljs-type">Float</span>) {}
+</code></pre>
+
+                    <p>Supported UI Parameter Types:</p>
+                    <div id="encapsuled"> <!-- Aun cuenta como capsula o ahora es rectangulo redondeado? -->
+                        <p><strong>String</strong> - Text Input</p>
+                        <p><strong>Float() / Int()</strong> - Numeric Stepper</p>
+                        <p><strong>DropDown() / Player()</strong> - Selection Options</p>
+                        <p><strong>Color</strong> - HSV Color Picker</p>
+                    </div>
+                </section>
+            </section>
+
+            <section class="utils">
+                <h3>Scripting Utilities</h3>
+                <section class="scripting">
+                    <h4>CustomShader</h4>
+                    <p>Easy runtime shader initialization and usage:</p>
+
+<pre class="hljs"><code class="language-haxe"><span class="hljs-keyword">var</span> myShader:<span class="hljs-type">CustomShader</span> = <span class="hljs-keyword">new</span> <span class="hljs-type">CustomShader</span>(<span class="hljs-string">"myFragOrVertShader"</span>);
+myShader.valueName = <span class="hljs-number">0.0</span>;
+myShader.addToCamera(<span class="hljs-type">myCamera</span>);
+myShader.addToCameras([<span class="hljs-type">myCamera1</span>, <span class="hljs-type">myCamera2</span>]);
+
+myCamera.addShader(<span class="hljs-type">myShader</span>);
+</code></pre>
+
+                </section>
+
+                <section class="scripting">
+                    <h4>WindowUtil</h4>
+                    <p>OS-level window control for display scaling, positioning, and desktop integration features (Mostly only for Windows devices, I dont think it can be made for other OS):</p>
+
+<pre class="hljs"><code class="language-haxe"><span class="hljs-comment">// Get the game window</span>
+<span class="hljs-keyword">var</span> myWindow = <span class="hljs-type">WindowUtil</span>.getWindow();
+
+<span class="hljs-comment">// Where first parameter is the window's name and the second it's append</span>
+<span class="hljs-type">WindowUtil</span>.setTitle(<span class="hljs-string">"Da window's new name"</span>, <span class="hljs-attr">false</span>);
+
+<span class="hljs-keyword">var</span> monitorW = <span class="hljs-type">WindowUtil</span>.monitorResolutionWidth;
+<span class="hljs-keyword">var</span> monitorH = <span class="hljs-type">WindowUtil</span>.monitorResolutionHeight;
+<span class="hljs-keyword">var</span> centerMonitor = <span class="hljs-type">WindowUtil</span>.getCenterMonitorPoint();
+
+<span class="hljs-type">WindowUtil</span>.centerWindowOnPoint(centerMon);
+<span class="hljs-keyword">var</span> centerWindow:<span class="hljs-type">FlxPoint</span> = <span class="hljs-type">WindowUtil</span>.getCenterWindowPoint();
+
+<span class="hljs-type">WindowUtil</span>.setGameDimensions(<span class="hljs-number">1280</span>, <span class="hljs-number">720</span>, [<span class="hljs-type">FlxG</span>.camera]);
+
+<span class="hljs-type">WindowUtil</span>.onClosing = <span class="hljs-keyword">function</span>() <span class="hljs-type">trace</span>(<span class="hljs-string">"Closing..."</span>);
+<span class="hljs-type">WindowUtil</span>.preventClose = <span class="hljs-literal">false</span>;
+
+<span class="hljs-comment">#if cpp  // Only on Windows devices</span>
+<span class="hljs-keyword">var</span> ramMB = <span class="hljs-type">WindowUtil</span>.obtainRAM();
+<span class="hljs-keyword">var</span> isWin10 = <span class="hljs-type">WindowUtil</span>.hasWindowsVersion(<span class="hljs-string">"10"</span>);
+<span class="hljs-keyword">var</span> wine = <span class="hljs-type">WindowUtil</span>.isWine();
+<span class="hljs-keyword">var</span> admin = <span class="hljs-type">WindowUtil</span>.isAdmin();
+
+<span class="hljs-type">WindowUtil</span>.setColorTransparent(<span class="hljs-number">0xFF000000</span>);
+<span class="hljs-type">WindowUtil</span>.resetWindowTransparency();
+<span class="hljs-type">WindowUtil</span>.setDarkMode();
+<span class="hljs-type">WindowUtil</span>.setLightMode();
+<span class="hljs-type">WindowUtil</span>.setWindowColorMode(<span class="hljs-literal">true</span>, <span class="hljs-literal">true</span>);
+<span class="hljs-type">WindowUtil</span>.setWindowBorderColor([<span class="hljs-number">255</span>, <span class="hljs-number">0</span>, <span class="hljs-number">128</span>, <span class="hljs-number">255</span>], <span class="hljs-literal">true</span>, <span class="hljs-literal">false</span>);
+<span class="hljs-type">WindowUtil</span>.setWindowTitleColor([<span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">255</span>]);
+<span class="hljs-type">WindowUtil</span>.redrawWindowHeader();
+<span class="hljs-type">WindowUtil</span>.setWindowVisibility(<span class="hljs-literal">true</span>);
+
+<span class="hljs-type">WindowUtil</span>.makeMessageBox(<span class="hljs-string">"Alert"</span>, <span class="hljs-string">"Hi"</span>, <span class="hljs-type">MB_ICONINFORMATION</span>, <span class="hljs-type">MB_OK</span>);
+<span class="hljs-type">WindowUtil</span>.showConsole();
+<span class="hljs-type">WindowUtil</span>.beep(<span class="hljs-number">800</span>, <span class="hljs-number">200</span>);
+<span class="hljs-type">WindowUtil</span>.screenShot(<span class="hljs-string">"screenshot.png"</span>);
+<span class="hljs-type">WindowUtil</span>.setTaskbarVisibility(<span class="hljs-literal">false</span>);
+<span class="hljs-type">WindowUtil</span>.setWallpaper(<span class="hljs-string">"wallpaper.png"</span>);
+<span class="hljs-type">WindowUtil</span>.setDesktopIconsVisibility(<span class="hljs-literal">false</span>);
+<span class="hljs-keyword">var</span> wallaperPath = <span class="hljs-type">WindowUtil</span>.getWallpaper();
+<span calss="hljs-comment">#end</span>
+</code></pre>
+
+                </section>
+
+                <section class="scripting">
+                    <h4>NdllUtil</h4>
+                    <p>Dynamic C++ NDLL loading:</p>
+
+<pre class="hljs"><code class="language-haxe"><span class="hljs-keyword">var</span> currentOS:<span class="hljs-type">String</span> = <span class="hljs-type">NdllUtil</span>.os;
+
+<span class="hljs-comment">// Path, function identifier, argument count</span>
+<span class="hljs-keyword">var</span> ndllFunction:<span class="hljs-type">Dynamic</span> = <span class="hljs-type">NdllUtil</span>.getFunction(<span class="hljs-type">Paths</span>.ndll(<span class="hljs-string">"myNdll"</span>), <span class="hljs-string">"functionName"</span>, <span class="hljs-number">2</span>);
+</code></pre>
+
+                </section>
+            </section>
+        </section>
+
+        <section id="threeD">
+            <h2>3D Rendering</h2>
+            <p>No se como va</p>
+        </section>
+    </main>
+</body>
+
+</html>
