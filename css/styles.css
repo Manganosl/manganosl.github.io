@@ -137,12 +137,22 @@ ul {
     margin: 10px 0;
 }
 
-li {
+ul li {
     background-color: rgba(20, 22, 28, 0.55);
     border: 1px solid rgba(60, 63, 77, 0.65);
     border-radius: 6px;
     padding: 8px 14px;
     margin: 8px 0;
+    color: #d6d8e2;
+}
+
+ol li {
+    background-color: rgba(20, 22, 28, 0.55);
+    border: 1px solid rgba(60, 63, 77, 0.65);
+    border-radius: 6px;
+    padding: 8px 14px;
+    margin: 8px 0;
+    margin-left: 15px;
     color: #d6d8e2;
 }
 
@@ -157,8 +167,6 @@ img {
     border-radius: 6px;
     border: 1px solid #3c3f4d;
     margin: 14px 0;
-
-    filter: blur(50px);
 }
 
 /* HighlightJS pa el codigiño */

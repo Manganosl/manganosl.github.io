@@ -4,12 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>NotePulse Documentation</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
@@ -18,6 +16,7 @@
         <div class="menu">
             <div class="menu-actions">
                 <a href="index.html">Main Page</a>
+                <a href="contact.html">Contact</a>
             </div>
             <div class="menu-links">
                 <a href="#desc">Description</a>
@@ -26,17 +25,15 @@
                 <a href="#playfield">PlayField</a>
                 <a href="#Chart">Chart Editor</a>
                 <a href="#modchart">Modchart</a>
-                <!--a href="#modding">Modding</a-->
+                <a href="#scripting">Scripting</a>
             </div>
         </div>
     </nav>
     <main>
         <section id="desc">
-            <h1>NP Lorem</h1>
-            <p>lorem ipsum dolor sit amet</p>
-            <p>
-                Latest stable version: Socorro necesito js<br>
-                Latest commit:
+            <h1>NotePulse</h1>
+            <p>This engine is a WIP fork of Psych Engine v0.7.3, made with the purpose of giving modders tool that make coding a lot easier, adding equivalents of tools other Friday Night Funkin' engines have.
+                <br><br>In this page you will find documentation
             </p>
         </section>
 
@@ -132,7 +129,7 @@
                     <li>Multi-lane playtesting with modchart toggle options</li>
                     <li>JSON-driven custom event parameter system</li>
                 </ul>
-                <img src="assets/chart.png" alt="Chart Editor Interface">
+                <img src="assets/chart.png" alt="Screenshot of the NotePulse chart editor showing a note grid and editing panels">
             </section>
 
             <section id="modchart">
@@ -158,7 +155,7 @@
                     <p>Includes a real-time visual editor. Position modchart events on the timeline grid to see instant
                         note position updates, path previews, and angle transforms.</p>
                 </section>
-                <img src="assets/modchart.gif" alt="Modchart Engine Preview">
+                <img src="assets/modchart.gif" alt="Animated preview of the modchart editor moving notes along curved paths">
             </section>
 
             <section id="crash">
@@ -168,22 +165,23 @@
                     transitions safely to a dedicated stack trace display state, allowing recovery back to the Main
                     Menu.
                 </p>
-                <img src="assets/crash-handler.png" alt="Crash Handler img">
             </section>
         </section>
 
+        <section id="scripting">
+        <h2>Scripting</h2>
         <section class="scripting">
             <div class="maximizar">
-                <img id="rightImg" src="assets/legacyEvent.png" alt="Legacy Events box">
-                <h4>Legacy Events</h4>
+                <img id="rightImg" src="assets/legacyEvent.png" alt="Legacy event box in the chart editor with two string parameters">
+                <h3>Legacy Events</h3>
                 <p>Legacy events without a JSON descriptor use the standard two-parameter string format (value1, value2).</p>
             </div>
         </section>
 
         <section class="scripting">
-            <h4>Custom JSON Events</h4>
+            <h3>Custom JSON Events</h3>
             <p>Structured custom events define their parameters via JSON files:</p>
-            <img id="rightImg" src="assets/newEvent.png" alt="New Events box">
+            <img id="rightImg" src="assets/newEvent.png" alt="Custom event box in the chart editor with parameters defined by JSON">
 
 <!-- Lo entiendo? A medias, pero supongo que si -->
 <pre class="hljs"><code class="language-json">{
@@ -209,7 +207,7 @@
 <span class="hljs-keyword">function</span> <span class="hljs-title">onEvent</span>(eventName:<span class="hljs-type">String</span>, v1:<span class="hljs-type">String</span>, v2:<span class="hljs-type">String</span>, strumTime:<span class="hljs-type">Float</span>) {}
 
 <span class="hljs-comment">// Modern typed callback</span>
-<span class="hljs-keyword">function</span> <span class="hljs-title">onChartEvent</span>(eventName:<span class="hljs-type">String</span>, parameters:<span class="hljs-type">Array</span><<span class="hljs-type">Dynamic</span>>, strumTime:<span class="hljs-type">Float</span>) {}
+<span class="hljs-keyword">function</span> <span class="hljs-title">onChartEvent</span>(eventName:<span class="hljs-type">String</span>, parameters:<span class="hljs-type">Array</span>&lt;<span class="hljs-type">Dynamic</span>&gt;, strumTime:<span class="hljs-type">Float</span>) {}
 </code></pre>
 
                     <p>Supported UI Parameter Types:</p>
@@ -220,7 +218,6 @@
                         <p><strong>Color</strong> - HSV Color Picker</p>
                     </div>
                 </section>
-            </section>
 
             <section class="utils">
                 <h3>Scripting Utilities</h3>
@@ -284,7 +281,7 @@ myCamera.addShader(<span class="hljs-type">myShader</span>);
 <span class="hljs-type">WindowUtil</span>.setWallpaper(<span class="hljs-string">"wallpaper.png"</span>);
 <span class="hljs-type">WindowUtil</span>.setDesktopIconsVisibility(<span class="hljs-literal">false</span>);
 <span class="hljs-keyword">var</span> wallaperPath = <span class="hljs-type">WindowUtil</span>.getWallpaper();
-<span calss="hljs-comment">#end</span>
+<span class="hljs-comment">#end</span>
 </code></pre>
 
                 </section>
@@ -302,12 +299,10 @@ myCamera.addShader(<span class="hljs-type">myShader</span>);
                 </section>
             </section>
         </section>
-
-        <section id="threeD">
-            <h2>3D Rendering</h2>
-            <p>No se como va</p>
-        </section>
     </main>
+    <footer>
+        <p>Created by Manganosl.</p>
+        <p>Here's my <a href="https://github.com/Manganosl" target="_blank" rel="noopener">GitHub profile</a></p>
+    </footer>
 </body>
-
 </html>

@@ -3,47 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Manganos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <nav>
-        <a href="#Intro">Introduction</a>
-        <a href="#Proj">Projects</a>
+        <div class="menu">
+            <div class="menu-actions">
+                <a href="index.html">Home</a>
+                <a href="notepulse.html">NotePulse</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="menu-links">
+                <a href="#Intro">Introduction</a>
+                <a href="#Proj">Projects</a>
+            </div>
+        </div>
     </nav>
     <main>
         <section id="Intro">
-            <h1>Name</h1>
+            <h1>Manganos</h1>
             <h2>Introduction</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro quidem sint, ipsum modi necessitatibus voluptas quis reprehenderit. 
-                Praesentium quae placeat odit magnam. Assumenda error quasi cupiditate placeat sed esse aut!</p>
-            <h4>Languages</h4>
-            <ul>
-                <il>Haxe</il>
-                <il>Lua</il>
-                <il>C++</il>
-                <il>Python</il>
-                <il>Java</il>
-            </ul>
-            <img src="" alt="Haxe">
-            <img src="" alt="Lua">
-            <img src="" alt="C++">
-            <img src="" alt="Python">
-            <img src="" alt="Java">
+            <p>Hi! I'm Manganos.<br>I like coding even tho I never end up releasing anything</p>
+            <h3>Languages</h3>
+            <ol>
+                <li>Haxe</li>
+                <li>Lua</li>
+                <li>C++</li>
+                <li>Python</li>
+                <li>Java</li>
+            </ol>
         </section>
+
         <section id="Proj">
             <h2>Projects</h2>
-            <h3>Proj1</h3>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure et, 
-                delectus consequuntur recusandae totam rem aspernatur magni eos quia in cum quae quis est voluptatibus perspiciatis dicta enim cumque odio!</p>
-            <button>Download</button> <!--Enviar a releases de github-->
-            <button>More</button> <!--Aqui enviar a otro html con informacion para modding-->
-            <h4>Proj2</h4>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Adipisci voluptatibus obcaecati eligendi magnam 
-                molestiae rem culpa dignissimos unde facilis quisquam cumque, possimus ex consequatur, ab eaque rerum nulla eos. Ratione!</p>
-            <button>Download</button> <!--Enviar a releases de github-->
-            <button>More</button> <!--Aqui enviar a otro html con informacion para modding-->
+            <section class="scripting">
+                <h3>NotePulse</h3>
+                <p>NotePulse is a rhythm game engine built with Haxe, Flixel and OpenFL. It adds a playfield system with independent key counts, a remastered chart editor and an improved set of libraries.</p>
+                <p>Charts from other engines can be imported through Moonchart, and scripts can react to both legacy and custom JSON events. The full feature list is on its own page.</p>
+                <p><a href="notepulse.html">Read more about NotePulse</a></p>
+            </section>
         </section>
     </main>
+    <footer>
+        <p>Created by Manganosl.</p>
+        <p>Here's my <a href="https://github.com/Manganosl" target="_blank" rel="noopener">GitHub profile</a></p>
+    </footer>
 </body>
 </html>
